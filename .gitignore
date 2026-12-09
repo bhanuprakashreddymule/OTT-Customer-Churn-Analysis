@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# Private customer databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Sensitive information
+.env
+
+# Temporary files
+*.tmp
+Thumbs.db
+.DS_Store
