@@ -1,0 +1,10 @@
+metric,value
+Customers,21.0
+Churned,6.0
+Retained,15.0
+Churn rate (%),28.57
+Retention rate (%),71.43
+Mean monthly charge,18.85
+Cancelled monthly charges,73.94
+Cancelled CLTV,2047.0
+Complaints per customer,0.43
